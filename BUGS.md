@@ -15,6 +15,11 @@ This repo is public: no secrets, tokens, home network details or personal data i
 
 ---
 
+## 2026-11-28 · Repo: tracked Wrangler cache file
+- **Symptom:** `worker/.wrangler/cache/wrangler-account.json` was a tracked file in this public repo. It held the Cloudflare account id and the account name, and the account name contains an email address.
+- **Real cause:** Wrangler wrote the file during a local run and it was committed with the Worker (7c7c7e9). `.wrangler/` in `.gitignore` keeps new files out but does not untrack one already committed.
+- **Fix:** Removed from tracking. Nothing read it: the deploy takes `CLOUDFLARE_ACCOUNT_ID` from the workflow. The old commit still shows the file; clearing that would mean rewriting history. (#13)
+
 ## 2026-10-28 · Standings
 - **Symptom:** From the Thursday game until Sunday's games were final, the standings showed the manager who was behind as already having lost that week.
 - **Real cause:** Any week with points was counted as a played game, so the nightly refresh locked in an in-progress matchup as decided.
