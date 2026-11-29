@@ -23,7 +23,7 @@ Sleeper API ──fetch.py──▶ data/raw/ (git)   ◀── GitHub Action, n
 
 - **git `data/raw/` is the archive.** Raw Sleeper responses, committed nightly at 10 PM ET by the Action. It's the
   source of truth if Sleeper ever changes; `scripts/seed-kv.js` rebuilds KV from it.
-- **One implementation of the math** — `scripts/compute.js` runs in the Worker (live) and in Node
+- **One implementation of the math** — `worker/src/compute.cjs` runs in the Worker (live) and in Node
   (`compute-node.js`, archive). No credentials anywhere: Sleeper is public and KV is bound to the Worker.
 
 ## Deploy / operate
@@ -61,7 +61,7 @@ assembled into the optimal projected lineup.
 
 ## Managers
 
-Sleeper display names → first names live in `scripts/compute.js` (`MANAGERS`). Seat 5 was Steve in
+Sleeper display names → first names live in `worker/src/compute.cjs` (`MANAGERS`). Seat 5 was Steve in
 2024 and Avery from 2025 — different people, tracked separately in the career table.
 
 ## Weekly prediction brief (`prediction/`)
