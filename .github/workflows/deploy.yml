@@ -107,7 +107,7 @@ jobs:
     environment: studio
     steps:
       - name: Join the tailnet
-        uses: tailscale/github-action@v3
+        uses: tailscale/github-action@v4
         with:
           oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
           oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
@@ -144,6 +144,11 @@ jobs:
           if [ "$rc" != 0 ] && grep -q 'is not the tip of main' <<< "$answer"; then
             tip="$(git -c http.extraheader="AUTHORIZATION: bearer $GH_TOKEN" ls-remote "https://github.com/$GITHUB_REPOSITORY" refs/heads/main | cut -f1)"
             [[ "$tip" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::could not read main's tip"; exit 1; }
+            # A newer commit that changes this workflow's deploy paths has a run of
+            # its own, which asks the gate; ask for the tip here only when none does.
+            # (A compare that lists 300 files may be cut short: leave it to those runs.)
+            files="$(gh api "repos/$GITHUB_REPOSITORY/compare/$GITHUB_SHA...$tip" --jq 'if (.files | length) >= 300 then "TRUNCATED" else .files[].filename end')" || { echo "::error::could not compare with main's tip"; exit 1; }
+            if grep -qE '^(worker/|scripts/build\.py$|scripts/compute\.js$|\.github/workflows/deploy\.yml$|TRUNCATED$)' <<< "$files"; then echo "a newer commit on main changes deployed files; its own run asks the gate"; exit 0; fi
             echo "asking for main's tip ${tip:0:7} instead"
             rc=0; answer="$(ssh "${opts[@]}" "$SSH_USER@$STUDIO_HOST" "deploy $tip" 2>&1)" || rc=$?
             echo "$answer"
