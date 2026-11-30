@@ -114,6 +114,7 @@ jobs:
           tags: tag:ci
       - name: Ask the gate
         env:
+          GH_TOKEN: ${{ github.token }}
           STUDIO_HOST: ${{ secrets.STUDIO_TAILSCALE_HOST }}
           SSH_USER: ${{ secrets.STUDIO_SSH_USER }}
           SSH_KEY: ${{ secrets.STUDIO_DEPLOY_SSH_KEY }}
@@ -136,6 +137,18 @@ jobs:
           done
           echo "$answer"
           printf '### Deploy gate\n```\n%s\n```\n' "$answer" >> "$GITHUB_STEP_SUMMARY"
-          # Overtaken by a newer push, whose own run asks: not a failure.
-          if [ "$rc" != 0 ] && grep -q 'is not the tip of main' <<< "$answer"; then exit 0; fi
+          # Overtaken by a newer push. That push may change only files outside
+          # this workflow's paths, so no run of its own would ask: ask for
+          # main's tip here. The gate deploys what changed since its last
+          # deploy, so the tip carries this commit's changes too.
+          if [ "$rc" != 0 ] && grep -q 'is not the tip of main' <<< "$answer"; then
+            tip="$(git -c http.extraheader="AUTHORIZATION: bearer $GH_TOKEN" ls-remote "https://github.com/$GITHUB_REPOSITORY" refs/heads/main | cut -f1)"
+            [[ "$tip" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::could not read main's tip"; exit 1; }
+            echo "asking for main's tip ${tip:0:7} instead"
+            rc=0; answer="$(ssh "${opts[@]}" "$SSH_USER@$STUDIO_HOST" "deploy $tip" 2>&1)" || rc=$?
+            echo "$answer"
+            printf '```\n%s\n```\n' "$answer" >> "$GITHUB_STEP_SUMMARY"
+            # Overtaken again: that newer commit's run, or this one's successor, asks.
+            if [ "$rc" != 0 ] && grep -q 'is not the tip of main' <<< "$answer"; then exit 0; fi
+          fi
           exit "$rc"
