@@ -17,7 +17,7 @@
 // No credentials anywhere: Sleeper is public, KV is bound to this Worker, and the brief is read
 // from the public repo (the weekly routine commits it to main; prediction/RUNBOOK.md step 9).
 
-import BBB from "../../scripts/compute.js";
+import BBB from "./compute.cjs";
 import { launcherIdentity } from "./launcher-identity.js";
 
 const USERNAME = "raghavr7";
@@ -181,7 +181,7 @@ async function whoIs(request, env) {
 }
 
 // Every key a season carries that the page renders, by the tab that renders it
-// (scripts/compute.js buildSeason() is the full list; managers, weeks and meta
+// (src/compute.cjs buildSeason() is the full list; managers, weeks and meta
 // are shared plumbing and stay). Add a key to compute.js -> add it here.
 const LUCK_KEYS = ["ui3", "ui4", "ui5", "sum3", "sum4", "sum5", "flips3", "flips4", "flips5", "projected", "projMean", "sos"];
 // Sub-tabs of the index, each with the fields only it renders. Net luck

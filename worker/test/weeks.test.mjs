@@ -5,7 +5,7 @@
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import BBB from "../../scripts/compute.js";
+import BBB from "../src/compute.cjs";
 
 const league = last => ({ settings: { playoff_week_start: 15, ...(last === undefined ? {} : { last_scored_leg: last }) } });
 const week = (a, b) => [{ roster_id: 1, matchup_id: 1, points: a }, { roster_id: 2, matchup_id: 1, points: b }];

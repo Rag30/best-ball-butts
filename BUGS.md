@@ -47,5 +47,5 @@ This repo is public: no secrets, tokens, home network details or personal data i
 
 ## 2026-09-03 · Career table
 - **Symptom:** Two different managers who held the same seat in different seasons showed as one person in the career table.
-- **Real cause:** `CAREER_ALIAS` in `scripts/compute.js` merged the seat's old owner into the new one.
+- **Real cause:** `CAREER_ALIAS` in `worker/src/compute.cjs` merged the seat's old owner into the new one.
 - **Fix:** Alias removed; career stats are per person. (commit a360b58, no PR)
