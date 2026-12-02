@@ -1,0 +1,264 @@
+{
+ "11604": {
+  "name": "Brock Bowers",
+  "manager": "Raghav",
+  "weeks_out": [],
+  "multiplier": 0.85,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Ankle from Wk10; missed Wks 11-12. LV is on bye Wk13 and Bowers said he expects to be back Dec 13 vs LAC.",
+  "confidence": "medium",
+  "source": "https://www.reviewjournal.com/sports/raiders/tight-end-bowers-confident-hell-return-for-raiders-after-their-bye-3920907/"
+ },
+ "4866": {
+  "name": "Saquon Barkley",
+  "manager": "Raghav",
+  "weeks_out": [],
+  "multiplier": 0.7,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Left the Wk12 Thanksgiving game at Dallas early with a stinger (second this season, after neck/illness the week before); Questionable for Wk13.",
+  "confidence": "low",
+  "source": "https://particle.news/story/saquon-barkley-leaves-cowboys-game-with-stinger-and-is-questionable-to-return"
+ },
+ "12517": {
+  "name": "Colston Loveland",
+  "manager": "Avery",
+  "weeks_out": [
+   13
+  ],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Knee; DraftKings lists him week-to-week and reports say he will miss time.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/01/nfl-injury-report-week-13/"
+ },
+ "12545": {
+  "name": "Tyler Shough",
+  "manager": "Emma",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Landed hard on his right (throwing) shoulder in Wk12; Sleeper lists him Out, one analyst leans toward him playing pending practice.",
+  "confidence": "low",
+  "source": "https://www.fantasypoints.com/nfl/articles/2026/week-13-nfl-fantasy-football-injury-report"
+ },
+ "8183": {
+  "name": "Brock Purdy",
+  "manager": "Emma",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Missed Wk12; Questionable for Wk13 with a leg/ankle injury.",
+  "confidence": "low",
+  "source": "https://bvmsports.com/2026/11/30/nfl-week-13-injury-report-watson-walker-purdy-updates/"
+ },
+ "5859": {
+  "name": "A.J. Brown",
+  "manager": "Avery",
+  "weeks_out": [
+   13,
+   14,
+   15,
+   16
+  ],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   17
+  ],
+  "reason": "Hamstring from Wk10; reported moved to IR ahead of Wk13, so 4 games minimum.",
+  "confidence": "low",
+  "source": "https://sports.yahoo.com/fantasy/articles/nfl-week-13-injury-report-212624662.html"
+ },
+ "11655": {
+  "name": "Tyrone Tracy Jr.",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Hamstring IR since Oct 27; The Athletic's Duggan says he could be reinstated when first eligible, before Wk13 vs SF. Not yet confirmed.",
+  "confidence": "low",
+  "source": "https://www.espn.com/nfl/player/_/id/4360516"
+ },
+ "12489": {
+  "name": "RJ Harvey",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Knee; short-term IR since late Oct, eligible from Wk13. No practice-window news found.",
+  "confidence": "low",
+  "source": "https://www.denverbroncos.com/news/broncos-promote-s-taylor-rapp-to-active-roster-place-rb-rj-harvey-on-injured-reserve"
+ },
+ "2133": {
+  "name": "Davante Adams",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   13,
+   14
+  ],
+  "reason": "Ruptured hamstring, surgery Oct 18, 6-10 week timeline (late Nov to late Dec). Still on IR; no newer news found.",
+  "confidence": "medium",
+  "source": "https://www.cbssports.com/nfl/news/rams-davante-adams-to-miss-6-10-weeks-ruptured-hamstring/"
+ },
+ "8154": {
+  "name": "Brian Robinson Jr.",
+  "manager": "Emma",
+  "weeks_out": [
+   13
+  ],
+  "multiplier": 0.7,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Hamstring; on IR since Nov 7 and still on IR; no activation news found.",
+  "confidence": "medium",
+  "source": "https://www.ajc.com/sports/2026/11/falcons-brian-robinson-jr-injured-reserve/"
+ },
+ "6801": {
+  "name": "Tee Higgins",
+  "manager": "Noelle",
+  "weeks_out": [],
+  "multiplier": 0.3,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Hamstring; missed Wk12 and reported still sidelined for Wk13.",
+  "confidence": "low",
+  "source": "https://sports.yahoo.com/fantasy/articles/nfl-week-13-injury-report-212624662.html"
+ },
+ "5850": {
+  "name": "Josh Jacobs",
+  "manager": "Lauren",
+  "weeks_out": [],
+  "multiplier": 0.7,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Finger surgery mid-Nov; did not play Wk12 and is Questionable. Reports on his Wk13 status conflict.",
+  "confidence": "low",
+  "source": "https://www.4for4.com/news/packers-rb-josh-jacobs-injury-report-ready-week-13"
+ },
+ "13276": {
+  "name": "Omar Cooper Jr.",
+  "manager": "Lauren",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Re-aggravated ankle Wk10; out Wks 11-12 and week-to-week. NYJ bye Wk13.",
+  "confidence": "low",
+  "source": "https://sports.yahoo.com/articles/york-jets-injured-receiver-omar-191132588.html"
+ },
+ "8121": {
+  "name": "Romeo Doubs",
+  "manager": "Noelle",
+  "weeks_out": [],
+  "multiplier": 0.4,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Shoulder; on IR since Oct 19 and eligible, but still on IR with no activation news.",
+  "confidence": "low",
+  "source": "https://clutchpoints.com/nfl/new-england-patriots/patriots-news-2-small-bits-positive-injury-vibes-amid-drake-maye-disaster"
+ },
+ "8151": {
+  "name": "Kenneth Walker III",
+  "manager": "Emma",
+  "weeks_out": [],
+  "multiplier": 0.85,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Groin; missed three games but reported on track to return for Wk13 vs the Rams.",
+  "confidence": "medium",
+  "source": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-second-injury-233814352.html"
+ },
+ "9756": {
+  "name": "Jordan Addison",
+  "manager": "Henry",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Thumb surgery in mid-Nov; reports conflict on IR. Missed Wk12; Questionable.",
+  "confidence": "low",
+  "source": "https://www.thefantasyfootballers.com/news/648484/jordan-addison-has-thumb-surgery-avoiding-ir/"
+ },
+ "13301": {
+  "name": "Antonio Williams",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.4,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Sleeper lists him Doubtful (knee, meniscus, surgery noted) after a 7.2-pt Wk12. No public timeline found.",
+  "confidence": "low",
+  "source": "Sleeper injury status in snapshot"
+ },
+ "7002": {
+  "name": "Juwan Johnson",
+  "manager": "Emma",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Hamstring; 0 pts in Wks 11-12 and still Questionable.",
+  "confidence": "low",
+  "source": "Sleeper injury status in snapshot"
+ },
+ "13346": {
+  "name": "Denzel Boston",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Inactive Wk12 (ESPN inactives list); still Questionable (quad).",
+  "confidence": "low",
+  "source": "https://espn.com/fantasy/football/story/_/page/FFSundayInactives-50595780/fantasy-football-injuries-nfl-week-12-inactive-active"
+ },
+ "12490": {
+  "name": "Bhayshul Tuten",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.7,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Ankle; cleared for Wk12 but scored 0 and is listed Questionable again.",
+  "confidence": "low",
+  "source": "https://www.fantasypros.com/nfl/news/554194/bhayshul-tuten-ankle-off-injury-report-week-12.php"
+ },
+ "5022": {
+  "name": "Dallas Goedert",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.8,
+  "multiplier_weeks": [
+   13
+  ],
+  "reason": "Left Wk12 at Dallas with a shoulder injury; Questionable.",
+  "confidence": "low",
+  "source": "https://particle.news/story/saquon-barkley-leaves-cowboys-game-with-stinger-and-is-questionable-to-return"
+ }
+}
