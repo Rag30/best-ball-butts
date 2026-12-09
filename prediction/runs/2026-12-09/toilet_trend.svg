@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="Helvetica,Arial,sans-serif" role="img" aria-label="Each manager's chance of finishing last, by weekly edition, Weeks 3 to 14">
+<rect width="720" height="300" fill="#ffffff"/>
+<line x1="40" y1="13" x2="54" y2="13" stroke="#2a78d6" stroke-width="3" stroke-dasharray="0.1 4.6" stroke-linecap="round"/><text x="58" y="17" font-size="11" fill="#1a201c">Conrad</text>
+<line x1="116" y1="13" x2="130" y2="13" stroke="#eb6834" stroke-width="3" stroke-dasharray="0.1 4.6" stroke-linecap="round"/><text x="134" y="17" font-size="11" fill="#1a201c">Lauren</text>
+<line x1="192" y1="13" x2="206" y2="13" stroke="#1baf7a" stroke-width="3" stroke-dasharray="0.1 4.6" stroke-linecap="round"/><text x="210" y="17" font-size="11" fill="#1a201c">Emma</text>
+<line x1="254" y1="13" x2="268" y2="13" stroke="#eda100" stroke-width="3" stroke-dasharray="0.1 4.6" stroke-linecap="round"/><text x="272" y="17" font-size="11" fill="#1a201c">Raghav</text>
+<line x1="330" y1="13" x2="344" y2="13" stroke="#e87ba4" stroke-width="3" stroke-dasharray="0.1 4.6" stroke-linecap="round"/><text x="348" y="17" font-size="11" fill="#1a201c">Avery</text>
+<line x1="399" y1="13" x2="413" y2="13" stroke="#008300" stroke-width="3" stroke-dasharray="0.1 4.6" stroke-linecap="round"/><text x="417" y="17" font-size="11" fill="#1a201c">Ben</text>
+<line x1="454" y1="13" x2="468" y2="13" stroke="#6250d6" stroke-width="3" stroke-dasharray="0.1 4.6" stroke-linecap="round"/><text x="472" y="17" font-size="11" fill="#1a201c">Noelle</text>
+<line x1="530" y1="13" x2="544" y2="13" stroke="#e34948" stroke-width="3" stroke-dasharray="0.1 4.6" stroke-linecap="round"/><text x="548" y="17" font-size="11" fill="#1a201c">Henry</text>
+<line x1="40" y1="272.0" x2="628" y2="272.0" stroke="#e4e8e5" stroke-width="1"/><text x="34" y="275.5" font-size="10" fill="#5b645e" text-anchor="end">0%</text>
+<line x1="40" y1="238.0" x2="628" y2="238.0" stroke="#e4e8e5" stroke-width="1"/><text x="34" y="241.5" font-size="10" fill="#5b645e" text-anchor="end">10%</text>
+<line x1="40" y1="204.0" x2="628" y2="204.0" stroke="#e4e8e5" stroke-width="1"/><text x="34" y="207.5" font-size="10" fill="#5b645e" text-anchor="end">20%</text>
+<line x1="40" y1="170.0" x2="628" y2="170.0" stroke="#e4e8e5" stroke-width="1"/><text x="34" y="173.5" font-size="10" fill="#5b645e" text-anchor="end">30%</text>
+<line x1="40" y1="136.0" x2="628" y2="136.0" stroke="#e4e8e5" stroke-width="1"/><text x="34" y="139.5" font-size="10" fill="#5b645e" text-anchor="end">40%</text>
+<line x1="40" y1="102.0" x2="628" y2="102.0" stroke="#e4e8e5" stroke-width="1"/><text x="34" y="105.5" font-size="10" fill="#5b645e" text-anchor="end">50%</text>
+<line x1="40" y1="68.0" x2="628" y2="68.0" stroke="#e4e8e5" stroke-width="1"/><text x="34" y="71.5" font-size="10" fill="#5b645e" text-anchor="end">60%</text>
+<line x1="40" y1="34.0" x2="628" y2="34.0" stroke="#e4e8e5" stroke-width="1"/><text x="34" y="37.5" font-size="10" fill="#5b645e" text-anchor="end">70%</text>
+<text x="40.0" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W3</text>
+<text x="93.5" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W4</text>
+<text x="146.9" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W5</text>
+<text x="200.4" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W6</text>
+<text x="253.8" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W7</text>
+<text x="307.3" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W8</text>
+<text x="360.7" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W9</text>
+<text x="414.2" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W10</text>
+<text x="467.6" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W11</text>
+<text x="521.1" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W12</text>
+<text x="574.5" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W13</text>
+<text x="628.0" y="287" font-size="10" fill="#5b645e" text-anchor="middle">W14</text>
+<text x="334.0" y="298" font-size="10" fill="#5b645e" text-anchor="middle">Toilet bowl %: chance of finishing last, by the week each brief previewed</text>
+<polyline points="40.0,209.8 93.5,203.9 146.9,236.2 200.4,253.8 253.8,264.5 307.3,267.9 360.7,267.8 414.2,269.0 467.6,269.3 521.1,271.4 574.5,269.3 628.0,272.0" fill="none" stroke="#2a78d6" stroke-width="2.4" stroke-dasharray="0.1 4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40.0" cy="209.8" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W3: 18.3%</title></circle>
+<circle cx="93.5" cy="203.9" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W4: 20.0%</title></circle>
+<circle cx="146.9" cy="236.2" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W5: 10.5%</title></circle>
+<circle cx="200.4" cy="253.8" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W6: 5.4%</title></circle>
+<circle cx="253.8" cy="264.5" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W7: 2.2%</title></circle>
+<circle cx="307.3" cy="267.9" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W8: 1.2%</title></circle>
+<circle cx="360.7" cy="267.8" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W9: 1.2%</title></circle>
+<circle cx="414.2" cy="269.0" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W10: 0.9%</title></circle>
+<circle cx="467.6" cy="269.3" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W11: 0.8%</title></circle>
+<circle cx="521.1" cy="271.4" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W12: 0.2%</title></circle>
+<circle cx="574.5" cy="269.3" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W13: 0.8%</title></circle>
+<circle cx="628.0" cy="272.0" r="3" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5"><title>Conrad, edition for Week W14: 0.0%</title></circle>
+<polyline points="40.0,233.8 93.5,231.1 146.9,236.0 200.4,195.3 253.8,200.8 307.3,236.0 360.7,218.5 414.2,208.7 467.6,171.3 521.1,136.4 574.5,116.9 628.0,210.6" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-dasharray="0.1 4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40.0" cy="233.8" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W3: 11.2%</title></circle>
+<circle cx="93.5" cy="231.1" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W4: 12.0%</title></circle>
+<circle cx="146.9" cy="236.0" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W5: 10.6%</title></circle>
+<circle cx="200.4" cy="195.3" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W6: 22.6%</title></circle>
+<circle cx="253.8" cy="200.8" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W7: 20.9%</title></circle>
+<circle cx="307.3" cy="236.0" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W8: 10.6%</title></circle>
+<circle cx="360.7" cy="218.5" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W9: 15.7%</title></circle>
+<circle cx="414.2" cy="208.7" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W10: 18.6%</title></circle>
+<circle cx="467.6" cy="171.3" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W11: 29.6%</title></circle>
+<circle cx="521.1" cy="136.4" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W12: 39.9%</title></circle>
+<circle cx="574.5" cy="116.9" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W13: 45.6%</title></circle>
+<circle cx="628.0" cy="210.6" r="3" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"><title>Lauren, edition for Week W14: 18.1%</title></circle>
+<polyline points="40.0,249.3 93.5,265.3 146.9,268.9 200.4,266.1 253.8,268.4 307.3,266.3 360.7,251.8 414.2,265.2 467.6,270.9 521.1,271.2 574.5,270.7 628.0,272.0" fill="none" stroke="#1baf7a" stroke-width="2.4" stroke-dasharray="0.1 4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40.0" cy="249.3" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W3: 6.7%</title></circle>
+<circle cx="93.5" cy="265.3" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W4: 2.0%</title></circle>
+<circle cx="146.9" cy="268.9" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W5: 0.9%</title></circle>
+<circle cx="200.4" cy="266.1" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W6: 1.7%</title></circle>
+<circle cx="253.8" cy="268.4" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W7: 1.1%</title></circle>
+<circle cx="307.3" cy="266.3" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W8: 1.7%</title></circle>
+<circle cx="360.7" cy="251.8" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W9: 5.9%</title></circle>
+<circle cx="414.2" cy="265.2" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W10: 2.0%</title></circle>
+<circle cx="467.6" cy="270.9" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W11: 0.3%</title></circle>
+<circle cx="521.1" cy="271.2" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W12: 0.2%</title></circle>
+<circle cx="574.5" cy="270.7" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W13: 0.4%</title></circle>
+<circle cx="628.0" cy="272.0" r="3" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5"><title>Emma, edition for Week W14: 0.0%</title></circle>
+<polyline points="40.0,264.6 93.5,261.3 146.9,251.3 200.4,259.7 253.8,267.5 307.3,263.5 360.7,270.3 414.2,268.8 467.6,269.7 521.1,272.0 574.5,272.0 628.0,272.0" fill="none" stroke="#eda100" stroke-width="2.4" stroke-dasharray="0.1 4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40.0" cy="264.6" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W3: 2.2%</title></circle>
+<circle cx="93.5" cy="261.3" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W4: 3.2%</title></circle>
+<circle cx="146.9" cy="251.3" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W5: 6.1%</title></circle>
+<circle cx="200.4" cy="259.7" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W6: 3.6%</title></circle>
+<circle cx="253.8" cy="267.5" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W7: 1.3%</title></circle>
+<circle cx="307.3" cy="263.5" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W8: 2.5%</title></circle>
+<circle cx="360.7" cy="270.3" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W9: 0.5%</title></circle>
+<circle cx="414.2" cy="268.8" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W10: 0.9%</title></circle>
+<circle cx="467.6" cy="269.7" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W11: 0.7%</title></circle>
+<circle cx="521.1" cy="272.0" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W12: 0.0%</title></circle>
+<circle cx="574.5" cy="272.0" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W13: 0.0%</title></circle>
+<circle cx="628.0" cy="272.0" r="3" fill="#eda100" stroke="#ffffff" stroke-width="1.5"><title>Raghav, edition for Week W14: 0.0%</title></circle>
+<polyline points="40.0,127.3 93.5,118.0 146.9,86.9 200.4,87.4 253.8,61.6 307.3,46.3 360.7,61.1 414.2,59.5 467.6,86.3 521.1,89.5 574.5,107.3 628.0,69.9" fill="none" stroke="#e87ba4" stroke-width="2.4" stroke-dasharray="0.1 4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40.0" cy="127.3" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W3: 42.6%</title></circle>
+<circle cx="93.5" cy="118.0" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W4: 45.3%</title></circle>
+<circle cx="146.9" cy="86.9" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W5: 54.5%</title></circle>
+<circle cx="200.4" cy="87.4" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W6: 54.3%</title></circle>
+<circle cx="253.8" cy="61.6" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W7: 61.9%</title></circle>
+<circle cx="307.3" cy="46.3" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W8: 66.4%</title></circle>
+<circle cx="360.7" cy="61.1" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W9: 62.0%</title></circle>
+<circle cx="414.2" cy="59.5" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W10: 62.5%</title></circle>
+<circle cx="467.6" cy="86.3" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W11: 54.6%</title></circle>
+<circle cx="521.1" cy="89.5" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W12: 53.7%</title></circle>
+<circle cx="574.5" cy="107.3" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W13: 48.4%</title></circle>
+<circle cx="628.0" cy="69.9" r="3" fill="#e87ba4" stroke="#ffffff" stroke-width="1.5"><title>Avery, edition for Week W14: 59.4%</title></circle>
+<polyline points="40.0,254.1 93.5,263.3 146.9,268.3 200.4,266.1 253.8,269.0 307.3,270.6 360.7,271.8 414.2,272.0 467.6,272.0 521.1,272.0 574.5,272.0 628.0,272.0" fill="none" stroke="#008300" stroke-width="2.4" stroke-dasharray="0.1 4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40.0" cy="254.1" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W3: 5.3%</title></circle>
+<circle cx="93.5" cy="263.3" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W4: 2.6%</title></circle>
+<circle cx="146.9" cy="268.3" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W5: 1.1%</title></circle>
+<circle cx="200.4" cy="266.1" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W6: 1.7%</title></circle>
+<circle cx="253.8" cy="269.0" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W7: 0.9%</title></circle>
+<circle cx="307.3" cy="270.6" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W8: 0.4%</title></circle>
+<circle cx="360.7" cy="271.8" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W9: 0.1%</title></circle>
+<circle cx="414.2" cy="272.0" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W10: 0.0%</title></circle>
+<circle cx="467.6" cy="272.0" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W11: 0.0%</title></circle>
+<circle cx="521.1" cy="272.0" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W12: 0.0%</title></circle>
+<circle cx="574.5" cy="272.0" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W13: 0.0%</title></circle>
+<circle cx="628.0" cy="272.0" r="3" fill="#008300" stroke="#ffffff" stroke-width="1.5"><title>Ben, edition for Week W14: 0.0%</title></circle>
+<polyline points="40.0,267.2 93.5,270.8 146.9,270.1 200.4,269.9 253.8,269.5 307.3,271.0 360.7,271.8 414.2,271.6 467.6,272.0 521.1,272.0 574.5,272.0 628.0,272.0" fill="none" stroke="#6250d6" stroke-width="2.4" stroke-dasharray="0.1 4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40.0" cy="267.2" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W3: 1.4%</title></circle>
+<circle cx="93.5" cy="270.8" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W4: 0.3%</title></circle>
+<circle cx="146.9" cy="270.1" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W5: 0.6%</title></circle>
+<circle cx="200.4" cy="269.9" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W6: 0.6%</title></circle>
+<circle cx="253.8" cy="269.5" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W7: 0.7%</title></circle>
+<circle cx="307.3" cy="271.0" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W8: 0.3%</title></circle>
+<circle cx="360.7" cy="271.8" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W9: 0.1%</title></circle>
+<circle cx="414.2" cy="271.6" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W10: 0.1%</title></circle>
+<circle cx="467.6" cy="272.0" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W11: 0.0%</title></circle>
+<circle cx="521.1" cy="272.0" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W12: 0.0%</title></circle>
+<circle cx="574.5" cy="272.0" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W13: 0.0%</title></circle>
+<circle cx="628.0" cy="272.0" r="3" fill="#6250d6" stroke="#ffffff" stroke-width="1.5"><title>Noelle, edition for Week W14: 0.0%</title></circle>
+<polyline points="40.0,229.9 93.5,222.3 146.9,218.3 200.4,237.6 253.8,234.8 307.3,214.3 360.7,222.9 414.2,221.0 467.6,224.5 521.1,251.5 574.5,255.7 628.0,195.5" fill="none" stroke="#e34948" stroke-width="2.4" stroke-dasharray="0.1 4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40.0" cy="229.9" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W3: 12.4%</title></circle>
+<circle cx="93.5" cy="222.3" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W4: 14.6%</title></circle>
+<circle cx="146.9" cy="218.3" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W5: 15.8%</title></circle>
+<circle cx="200.4" cy="237.6" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W6: 10.1%</title></circle>
+<circle cx="253.8" cy="234.8" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W7: 11.0%</title></circle>
+<circle cx="307.3" cy="214.3" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W8: 17.0%</title></circle>
+<circle cx="360.7" cy="222.9" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W9: 14.4%</title></circle>
+<circle cx="414.2" cy="221.0" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W10: 15.0%</title></circle>
+<circle cx="467.6" cy="224.5" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W11: 14.0%</title></circle>
+<circle cx="521.1" cy="251.5" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W12: 6.0%</title></circle>
+<circle cx="574.5" cy="255.7" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W13: 4.8%</title></circle>
+<circle cx="628.0" cy="195.5" r="3" fill="#e34948" stroke="#ffffff" stroke-width="1.5"><title>Henry, edition for Week W14: 22.5%</title></circle>
+<text x="547.8" y="272.0" transform="rotate(0.0 547.8 272.0)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#eda100" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Raghav</text>
+<text x="440.9" y="272.0" transform="rotate(0.0 440.9 272.0)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#008300" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Ben</text>
+<text x="601.3" y="272.0" transform="rotate(0.0 601.3 272.0)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#008300" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Ben</text>
+<text x="494.4" y="272.0" transform="rotate(0.0 494.4 272.0)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#6250d6" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Noelle</text>
+<text x="334.0" y="267.9" transform="rotate(-0.1 334.0 267.9)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#2a78d6" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Conrad</text>
+<text x="173.6" y="270.0" transform="rotate(-0.2 173.6 270.0)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#6250d6" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Noelle</text>
+<text x="173.6" y="87.1" transform="rotate(0.6 173.6 87.1)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#e87ba4" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Avery</text>
+<text x="387.5" y="269.6" transform="rotate(-1.6 387.5 269.6)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#eda100" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Raghav</text>
+<text x="387.5" y="60.3" transform="rotate(-1.6 387.5 60.3)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#e87ba4" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Avery</text>
+<text x="280.5" y="269.8" transform="rotate(1.7 280.5 269.8)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#008300" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Ben</text>
+<text x="387.5" y="222.0" transform="rotate(-2.1 387.5 222.0)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#e34948" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Henry</text>
+<text x="227.1" y="267.3" transform="rotate(2.4 227.1 267.3)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#1baf7a" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Emma</text>
+<text x="66.7" y="232.4" transform="rotate(-2.9 66.7 232.4)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#eb6834" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Lauren</text>
+<text x="227.1" y="236.2" transform="rotate(-3.1 227.1 236.2)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#e34948" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Henry</text>
+<text x="66.7" y="262.9" transform="rotate(-3.5 66.7 262.9)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#eda100" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Raghav</text>
+<text x="547.8" y="253.6" transform="rotate(4.5 547.8 253.6)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#e34948" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Henry</text>
+<text x="227.1" y="198.1" transform="rotate(5.9 227.1 198.1)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#eb6834" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Lauren</text>
+<text x="66.7" y="206.8" transform="rotate(-6.3 66.7 206.8)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#2a78d6" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Conrad</text>
+<text x="387.5" y="258.5" transform="rotate(14.1 387.5 258.5)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#1baf7a" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Emma</text>
+<text x="547.8" y="98.4" transform="rotate(18.5 547.8 98.4)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#e87ba4" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Avery</text>
+<text x="547.8" y="126.7" transform="rotate(-20.0 547.8 126.7)" dy="3.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#eb6834" stroke="#ffffff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Lauren</text>
+<line x1="632.0" y1="69.9" x2="640.0" y2="69.9" stroke="#e87ba4" stroke-width="1"/><text x="643.0" y="73.4" font-size="10" fill="#1a201c">Avery 59%</text>
+<line x1="632.0" y1="195.5" x2="640.0" y2="195.5" stroke="#e34948" stroke-width="1"/><text x="643.0" y="199.0" font-size="10" fill="#1a201c">Henry 23%</text>
+<line x1="632.0" y1="210.6" x2="640.0" y2="210.6" stroke="#eb6834" stroke-width="1"/><text x="643.0" y="214.1" font-size="10" fill="#1a201c">Lauren 18%</text>
+<line x1="632.0" y1="272.0" x2="640.0" y2="226.0" stroke="#008300" stroke-width="1"/><text x="643.0" y="229.5" font-size="10" fill="#1a201c">Ben 0%</text>
+<line x1="632.0" y1="272.0" x2="640.0" y2="238.0" stroke="#2a78d6" stroke-width="1"/><text x="643.0" y="241.5" font-size="10" fill="#1a201c">Conrad 0%</text>
+<line x1="632.0" y1="272.0" x2="640.0" y2="250.0" stroke="#1baf7a" stroke-width="1"/><text x="643.0" y="253.5" font-size="10" fill="#1a201c">Emma 0%</text>
+<line x1="632.0" y1="272.0" x2="640.0" y2="262.0" stroke="#6250d6" stroke-width="1"/><text x="643.0" y="265.5" font-size="10" fill="#1a201c">Noelle 0%</text>
+<line x1="632.0" y1="272.0" x2="640.0" y2="274.0" stroke="#eda100" stroke-width="1"/><text x="643.0" y="277.5" font-size="10" fill="#1a201c">Raghav 0%</text>
+</svg>

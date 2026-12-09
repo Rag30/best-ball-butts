@@ -1,0 +1,288 @@
+{
+ "11604": {
+  "name": "Brock Bowers",
+  "manager": "Raghav",
+  "weeks_out": [],
+  "multiplier": 0.8,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Ankle from Wk10; missed Wks 11-12, then LV bye Wk13. Kubiak: 'We expect to get Brock healthy and have him ready for the Chargers' (Wk14). Still Questionable.",
+  "confidence": "medium",
+  "source": "https://www.yardbarker.com/nfl/articles/klint_kubiak_gives_update_on_brock_bowers_injury/s1_17615_44642598"
+ },
+ "12517": {
+  "name": "Colston Loveland",
+  "manager": "Avery",
+  "weeks_out": [
+   14
+  ],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Left knee injury on Thanksgiving; week-to-week pending a second opinion, listed Out; expected back this season.",
+  "confidence": "low",
+  "source": "https://chicago.suntimes.com/bears/2026/11/27/bears-colston-loveland-knee-injury-update-lions-cole-kmet-ben-johnson-tight-end"
+ },
+ "12545": {
+  "name": "Tyler Shough",
+  "manager": "Emma",
+  "weeks_out": [
+   14,
+   15
+  ],
+  "multiplier": 0.4,
+  "multiplier_weeks": [
+   16,
+   17
+  ],
+  "reason": "Separated (AC joint) throwing shoulder in Wk12, roughly a six-week injury; not on IR, 'chance to return in three weeks' (Dec 1). Rattler started Wk13.",
+  "confidence": "low",
+  "source": "https://www.fox10tv.com/2026/12/01/saints-lose-qb-shough-indefinitely-shoulder-injury-reports-say/"
+ },
+ "5859": {
+  "name": "A.J. Brown",
+  "manager": "Avery",
+  "weeks_out": [
+   14,
+   15,
+   16
+  ],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   17
+  ],
+  "reason": "Hamstring from Wk10; moved to IR ahead of Wk13 (4 games minimum: Wks 13-16).",
+  "confidence": "low",
+  "source": "https://sports.yahoo.com/fantasy/articles/nfl-week-13-injury-report-212624662.html"
+ },
+ "11655": {
+  "name": "Tyrone Tracy Jr.",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Hamstring IR since Oct 28; designated for return and practicing, but did not play Wk13.",
+  "confidence": "low",
+  "source": "https://www.giants.com/news/rb-tyrone-tracy-jr-cb-korie-black-designated-for-return-from-injured-reserve"
+ },
+ "2133": {
+  "name": "Davante Adams",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   14,
+   15
+  ],
+  "reason": "Ruptured hamstring, surgery Oct 18, 6-10 week timeline (late Nov to late Dec). Still on IR; no newer 2026 news found.",
+  "confidence": "low",
+  "source": "https://www.cbssports.com/nfl/news/rams-davante-adams-to-miss-6-10-weeks-ruptured-hamstring/"
+ },
+ "8154": {
+  "name": "Brian Robinson Jr.",
+  "manager": "Emma",
+  "weeks_out": [
+   14
+  ],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Hamstring; IR since Nov 7 after a practice setback; still on IR, no activation news.",
+  "confidence": "low",
+  "source": "https://www.ajc.com/sports/2026/11/falcons-brian-robinson-jr-injured-reserve/"
+ },
+ "6801": {
+  "name": "Tee Higgins",
+  "manager": "Noelle",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Hamstring; missed Wks 12-13, no December update found.",
+  "confidence": "low",
+  "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/tee-higgins-hamstring-wont-practice-weds"
+ },
+ "13276": {
+  "name": "Omar Cooper Jr.",
+  "manager": "Lauren",
+  "weeks_out": [],
+  "multiplier": 0.7,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Re-aggravated ankle (plus groin); out Wks 11-12, NYJ bye Wk13; Wk14 vs DEN is his next chance.",
+  "confidence": "low",
+  "source": "https://www.thefantasyfootballers.com/news/650084/omar-cooper-jr-will-remain-out-for-week-12/"
+ },
+ "12490": {
+  "name": "Bhayshul Tuten",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Foot/ankle; ruled out for Wk13 after no practice all week.",
+  "confidence": "low",
+  "source": "https://www.jaguars.com/news/friday-quick-hits-washington-strange-and-tuten-out"
+ },
+ "9487": {
+  "name": "Parker Washington",
+  "manager": "Emma",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Shoulder (AC joint) aggravated in practice; ruled out Wk13.",
+  "confidence": "low",
+  "source": "https://www.jaguars.com/news/friday-quick-hits-washington-strange-and-tuten-out"
+ },
+ "9480": {
+  "name": "Brenton Strange",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Concussion Nov 29 (Wk12); ruled out Wk13, still in protocol.",
+  "confidence": "low",
+  "source": "https://baynews9.com/fl/tampa/ap-online/2026/12/04/jaguars-rule-out-offensive-trio-wr-parker-washington-rb-bhayshul-tuten-and-te-brenton-strange"
+ },
+ "5022": {
+  "name": "Dallas Goedert",
+  "manager": "Ben",
+  "weeks_out": [
+   14
+  ],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Right shoulder on Thanksgiving; wearing a sling, week-to-week, missed Wk13.",
+  "confidence": "low",
+  "source": "https://www.inquirer.com/eagles/dallas-goedert-shoulder-injury-nfl-week-13-cardinals-zach-ertz-20261202.html"
+ },
+ "11566": {
+  "name": "Jayden Daniels",
+  "manager": "Noelle",
+  "weeks_out": [],
+  "multiplier": 0.85,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Left ankle sprain early in Wk13 (0.4 pts); MRI clean, Quinn says he will practice and prepare to play Wk14.",
+  "confidence": "medium",
+  "source": "https://www.thefantasyfootballers.com/news/651984/jayden-daniels-will-practice-after-mri-yields-good-news/"
+ },
+ "9221": {
+  "name": "Jahmyr Gibbs",
+  "manager": "Henry",
+  "weeks_out": [],
+  "multiplier": 0.75,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Low-ankle sprain late in Wk13; day-to-day, Rapoport says he could be held out Wk14.",
+  "confidence": "low",
+  "source": "https://www.thefantasyfootballers.com/news/651969/jahmyr-gibbs-day-to-day-with-ankle-issue/"
+ },
+ "7021": {
+  "name": "Rico Dowdle",
+  "manager": "Noelle",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Concussion on SNF Wk13 (0.3 pts); must clear protocol.",
+  "confidence": "low",
+  "source": "https://www.rotoballer.com/player-news/rico-dowdle-concussion-ruled-out/2014627"
+ },
+ "8150": {
+  "name": "Kyren Williams",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.8,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Turf toe limiting workload (5 touches Wk13); McVay confirmed the reduced role, Corum leads the backfield.",
+  "confidence": "low",
+  "source": "https://www.thefantasyfootballers.com/news/651972/kyren-williams-workload-affected-by-toe-issue/"
+ },
+ "12481": {
+  "name": "Cam Skattebo",
+  "manager": "Avery",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Right calf from Wk12; no practice all week and ruled out Wk13.",
+  "confidence": "low",
+  "source": "https://www.thefantasyfootballers.com/news/651381/cam-skattebo-wont-play-sunday/"
+ },
+ "5872": {
+  "name": "Deebo Samuel Sr.",
+  "manager": "Raghav",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   14
+  ],
+  "reason": "Shoulder; did not play Wk13 and Sleeper lists him Questionable. No 2026 news found.",
+  "confidence": "low",
+  "source": "Sleeper injury status (no public report found)"
+ },
+ "13286": {
+  "name": "Jadarian Price",
+  "manager": "Noelle",
+  "weeks_out": [
+   14,
+   15,
+   16,
+   17
+  ],
+  "multiplier": 1.0,
+  "multiplier_weeks": [],
+  "reason": "Knee (ACL); Sleeper lists him Out. Treated as out for the season.",
+  "confidence": "low",
+  "source": "Sleeper injury status (Knee - ACL, Out)"
+ },
+ "8205": {
+  "name": "Isiah Pacheco",
+  "manager": "Henry",
+  "weeks_out": [
+   14
+  ],
+  "multiplier": 0.7,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Back; on IR per Sleeper, no activation news found.",
+  "confidence": "low",
+  "source": "Sleeper injury status (IR)"
+ },
+ "7567": {
+  "name": "Kenny Gainwell",
+  "manager": "Avery",
+  "weeks_out": [
+   14
+  ],
+  "multiplier": 0.7,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Shoulder; on IR per Sleeper, no activation news found.",
+  "confidence": "low",
+  "source": "Sleeper injury status (IR)"
+ }
+}

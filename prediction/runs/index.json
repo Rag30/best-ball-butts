@@ -1,6 +1,17 @@
 {
  "editions": [
   {
+   "run": "2026-12-09",
+   "week": 14,
+   "title": "Best Ball Butts 2026: Week 14 outlook",
+   "brief": "2026-12-09/brief.md",
+   "pdf": "2026-12-09/Best Ball Butts 2026 - Week 14 brief.pdf",
+   "charts": [
+    "weekly_points.svg",
+    "toilet_trend.svg"
+   ]
+  },
+  {
    "run": "2026-12-02",
    "week": 13,
    "title": "Best Ball Butts 2026: Week 13 outlook",
