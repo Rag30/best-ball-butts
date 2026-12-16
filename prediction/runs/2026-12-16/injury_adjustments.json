@@ -1,0 +1,192 @@
+{
+ "12517": {
+  "name": "Colston Loveland",
+  "manager": "Avery",
+  "weeks_out": [
+   15
+  ],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Left knee MCL sprain (Thanksgiving); inactive Wk14, Ben Johnson says he won't practice this week; week-to-week.",
+  "confidence": "medium",
+  "source": "https://www.fantasyalarm.com/articles/nfl/injury-report/nfl-injury-report-2026-fantasy-football-week-15/199989"
+ },
+ "12545": {
+  "name": "Tyler Shough",
+  "manager": "Emma",
+  "weeks_out": [
+   15,
+   16
+  ],
+  "multiplier": 0.4,
+  "multiplier_weeks": [
+   17
+  ],
+  "reason": "Separated (AC joint) throwing shoulder in Wk12, roughly a six-week injury; listed Out, no return news.",
+  "confidence": "low",
+  "source": "https://www.fantasypoints.com/nfl/articles/2026/week-15-nfl-fantasy-football-injury-report"
+ },
+ "2133": {
+  "name": "Davante Adams",
+  "manager": "Conrad",
+  "weeks_out": [
+   15
+  ],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   16,
+   17
+  ],
+  "reason": "Ruptured hamstring Oct 18, 6-10 week timeline (Nov 29 to Dec 27); still on IR, no activation news found.",
+  "confidence": "low",
+  "source": "https://www.cbssports.com/nfl/news/rams-davante-adams-to-miss-6-10-weeks-ruptured-hamstring/"
+ },
+ "8154": {
+  "name": "Brian Robinson Jr.",
+  "manager": "Emma",
+  "weeks_out": [
+   15
+  ],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Hamstring; on IR since Nov 7, no activation news found.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+ },
+ "9487": {
+  "name": "Parker Washington",
+  "manager": "Emma",
+  "weeks_out": [],
+  "multiplier": 0.85,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Shoulder (AC joint); missed Wks 13-14, expected to return Wk15 vs HOU.",
+  "confidence": "medium",
+  "source": "https://www.forbes.com/sites/bryantoporek/2026/12/15/fantasy-football-week-15-injury-report-patrick-mahomes-tucker-kraft-and-more/"
+ },
+ "5022": {
+  "name": "Dallas Goedert",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Right shoulder; missed Wks 13-14, limited in the Eagles' first Wk15 practice report, week-to-week.",
+  "confidence": "low",
+  "source": "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/"
+ },
+ "9221": {
+  "name": "Jahmyr Gibbs",
+  "manager": "Henry",
+  "weeks_out": [],
+  "multiplier": 0.65,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Low-ankle sprain Wk13; inactive Wk14 after soreness; Campbell's early plan is for him to play Wk15 vs MIN.",
+  "confidence": "medium",
+  "source": "https://www.rotowire.com/football/headlines/jahmyr-gibbs-injury-still-targeting-week-15-return-653373"
+ },
+ "7523": {
+  "name": "Trevor Lawrence",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Concussion protocol after the Wk14 MNF win (self-reported); short week, Quinn Ewers starts if he doesn't clear.",
+  "confidence": "medium",
+  "source": "https://www.nfl.com/news/jaguars-qb-trevor-lawrence-placed-in-concussion-protocol-following-monday-night-win"
+ },
+ "4046": {
+  "name": "Patrick Mahomes",
+  "manager": "Noelle",
+  "weeks_out": [],
+  "multiplier": 0.85,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Left hamstring in the Wk14 loss to CIN; says he expects to be ready for Wk15, team evaluating.",
+  "confidence": "medium",
+  "source": "https://www.forbes.com/sites/bryantoporek/2026/12/15/fantasy-football-week-15-injury-report-patrick-mahomes-tucker-kraft-and-more/"
+ },
+ "13287": {
+  "name": "Jeremiyah Love",
+  "manager": "Noelle",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "High-ankle sprain, IR since Nov 3; designated to return Dec 3, LaFleur targets the Dec 20 game vs NYJ.",
+  "confidence": "medium",
+  "source": "https://www.azcardinals.com/news/with-more-evaluation-to-come-cardinals-open-practice-window-for-jeremiyah-love"
+ },
+ "6786": {
+  "name": "CeeDee Lamb",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.9,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Nursing an ankle injury through the DAL Wk14 bye; expected to play Wk15.",
+  "confidence": "medium",
+  "source": "https://www.thefantasyfootballers.com/news/652175/ceedee-lamb-nursing-ankle-injury-should-play-week-15/"
+ },
+ "4037": {
+  "name": "Chris Godwin Jr.",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Shoulder soreness; inactive Wk14 and did not practice to open Wk15.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+ },
+ "2505": {
+  "name": "Darren Waller",
+  "manager": "Lauren",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Knee; missed Wk14 and still missing practice.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+ },
+ "12495": {
+  "name": "Ollie Gordon II",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.4,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Ankle; did not practice and inactive Wk14; questionable for Wk15.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
+ },
+ "12512": {
+  "name": "Quinshon Judkins",
+  "manager": "Avery",
+  "weeks_out": [],
+  "multiplier": 0.4,
+  "multiplier_weeks": [
+   15
+  ],
+  "reason": "Concussion; ruled out Wk14, still in protocol to open Wk15.",
+  "confidence": "medium",
+  "source": "https://www.nbcsports.com/fantasy/football/news/nfl-week-15-injury-report-tucker-kraft-tears-mcl-judkins-still-in-protocol-trevor-lawrence-concussed"
+ }
+}
