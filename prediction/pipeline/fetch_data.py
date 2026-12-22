@@ -32,6 +32,10 @@ if SNAP:
     L = b["league"]; dump(L, "l_2026.json"); last = int(b["last_completed_week"]); START = last + 1
     dump(b["rosters"], "r_2026.json"); dump(b["users"], "u_2026.json"); dump(b["winners_bracket"], "wb_2026.json")
     for w, d in b["matchups"].items(): dump(d, f"m26_w{w}.json")
+    # The export stops at Week 14. Played playoff weeks (15+) must be saved first, from sleeper-draft__get_matchups.
+    miss = [w for w in range(15, START) if not os.path.isfile(f"m26_w{w}.json")]
+    if miss:
+        sys.exit(f"missing playoff matchups {miss}: save sleeper-draft__get_matchups(week=N) output as m26_wN.json in the run dir, then rerun")
     for w, d in b["transactions"].items(): dump(d, f"tx_w{w}.json")
     for w, d in b["stats"].items(): dump(d, f"s26_w{w}.json")
     for w, d in b["projections"].items(): dump(d, f"p26_w{w}.json")
@@ -47,7 +51,7 @@ else:
     json.dump({"start": START, "last_scored": last, "source": "direct Sleeper API"}, open("week.json", "w"))
     get(f"https://api.sleeper.app/v1/league/{LG}/rosters", "r_2026.json"); get(f"https://api.sleeper.app/v1/league/{LG}/users", "u_2026.json")
     get(f"https://api.sleeper.app/v1/league/{LG}/winners_bracket", "wb_2026.json")
-    for w in range(1, 15): get(f"https://api.sleeper.app/v1/league/{LG}/matchups/{w}", f"m26_w{w}.json")
+    for w in range(1, max(15, START)): get(f"https://api.sleeper.app/v1/league/{LG}/matchups/{w}", f"m26_w{w}.json")
     for w in range(1, START + 1): get(f"https://api.sleeper.app/v1/league/{LG}/transactions/{w}", f"tx_w{w}.json")
     for w in range(1, START): get(f"https://api.sleeper.app/v1/stats/nfl/regular/2026/{w}", f"s26_w{w}.json")
     for w in range(1, 18): get(f"https://api.sleeper.app/projections/nfl/2026/{w}?season_type=regular&{POSQ}", f"p26_w{w}.json")

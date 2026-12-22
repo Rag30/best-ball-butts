@@ -78,8 +78,9 @@ def pairs(M):
     by=defaultdict(list)
     for e in M: by[e["matchup_id"]].append(e["roster_id"])
     return [tuple(v) for v in by.values()]
-MW={w:json.load(open(f"m26_w{w}.json")) for w in range(1,15)}
+MW={w:json.load(open(f"m26_w{w}.json")) for w in range(1,max(15,L+1))}  # playoff weeks 15+ are locked too once played
 sched={w:pairs(MW[w]) for w in range(1,15)}; actual={w:{e["roster_id"]:e["points"] for e in MW[w]} for w in range(1,L+1)}
+LR=min(L,14)  # regular-season weeks locked (record and PF count only weeks 1-14)
 ids=[rid[m] for m in mgrs]; name={rid[m]:m for m in mgrs}
 S={}; PAPER={}; eff={r:rng.normal(0,a.teamsd,N) for r in ids}
 for w in SW:
@@ -93,6 +94,8 @@ for w in range(1,15):
         PF[x]+=sx; PF[y]+=sy; W[x]+=(sx>sy)+0.5*(sx==sy); W[y]+=(sy>sx)+0.5*(sx==sy)
 key=np.stack([-(W[r]*1e6+PF[r]) for r in ids],axis=1); seeds=np.array(ids)[np.argsort(key,axis=1)]
 def g(x,y,w):
+    if w<=L:  # playoff week already played: use the real Sleeper result
+        sx=np.array([actual[w][v] for v in x]); sy=np.array([actual[w][v] for v in y]); return np.where(sx>sy,x,y)
     sx=np.array([S[(w,v)][i] for i,v in enumerate(x)]); sy=np.array([S[(w,v)][i] for i,v in enumerate(y)]); return np.where(sx>sy,x,y)
 s1,s2,s3,s4,s5,s6,s7,s8=[seeds[:,i] for i in range(8)]
 wA=g(s3,s6,15); wB=g(s4,s5,15); f1=g(s1,wB,16); f2=g(s2,wA,16); c=g(f1,f2,17); ru=np.where(c==f1,f2,f1)
@@ -104,8 +107,8 @@ RW=[w for w in SW if w<=14]
 res={}
 for r in ids:
     fin={k:float(np.mean(place[:,k-1]==r)) for k in range(1,9)}; sd_={k:float(np.mean(seeds[:,k-1]==r)) for k in range(1,9)}
-    res[name[r]]=dict(locked_w=float(sum((actual[w][r]>actual[w][[p for p in sum(sched[w],()) if p!=r and (r,p) in [(x,y) for x,y in sched[w]]+[(y,x) for x,y in sched[w]]][0]]) for w in range(1,L+1))),
-        locked_pf=float(sum(actual[w][r] for w in range(1,L+1))),x_wins=float(W[r].mean()),x_pf=float(PF[r].mean()),
+    res[name[r]]=dict(locked_w=float(sum((actual[w][r]>actual[w][[p for p in sum(sched[w],()) if p!=r and (r,p) in [(x,y) for x,y in sched[w]]+[(y,x) for x,y in sched[w]]][0]]) for w in range(1,LR+1))),
+        locked_pf=float(sum(actual[w][r] for w in range(1,LR+1))),x_wins=float(W[r].mean()),x_pf=float(PF[r].mean()),
         bb_avg=float(np.mean([S[(w,r)].mean() for w in RW])),paper_avg=float(np.mean([PAPER[(w,r)] for w in RW])),
         wk_sd=float(np.mean([S[(w,r)].std() for w in RW])),
         playoff=sum(sd_[k] for k in range(1,7)),bye=sd_[1]+sd_[2],seed1=sd_[1],final=fin[1]+fin[2],title=fin[1],
@@ -113,5 +116,5 @@ for r in ids:
         weekly_paper={w:PAPER[(w,r)] for w in SW})
 print(f"config: {vars(a)}\n{'Manager':8}{'rec':>5}{'paper':>7}{'BBavg':>7}{'wkSD':>6}{'xW':>6}{'xPF':>6}{'PO':>6}{'Bye':>6}{'Final':>7}{'Title':>7}{'xFin':>6}")
 for m,v in sorted(res.items(),key=lambda kv:-kv[1]["title"]):
-    print(f"{m:8}{int(v['locked_w']):>3}-{L-int(v['locked_w'])}{v['paper_avg']:7.1f}{v['bb_avg']:7.1f}{v['wk_sd']:6.1f}{v['x_wins']:6.2f}{v['x_pf']:6.0f}{v['playoff']:6.0%}{v['bye']:6.0%}{v['final']:7.0%}{v['title']:7.1%}{v['x_finish']:6.2f}")
+    print(f"{m:8}{int(v['locked_w']):>3}-{LR-int(v['locked_w'])}{v['paper_avg']:7.1f}{v['bb_avg']:7.1f}{v['wk_sd']:6.1f}{v['x_wins']:6.2f}{v['x_pf']:6.0f}{v['playoff']:6.0%}{v['bye']:6.0%}{v['final']:7.0%}{v['title']:7.1%}{v['x_finish']:6.2f}")
 if a.out: json.dump({"config":vars(a),"results":res},open(a.out,"w"),indent=1)
