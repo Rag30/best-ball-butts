@@ -32,7 +32,7 @@ for m in M:
         u_delta_gci={e:round(100*(U[(e,"gci")][m]["title"]-R[(e,"gci")][m]["title"]),1) for e in ENG},
         finish={k:100*mean([R[r][m]["finish"][str(k)] for r in R]) for k in range(1,9)},
         seed={k:100*mean([R[r][m]["seed"][str(k)] for r in R]) for k in range(1,9)},
-        rec=f"{int(R[('blend','gci')][m]['locked_w'])}-{START-1-int(R[('blend','gci')][m]['locked_w'])}",pf=R[('blend','gci')][m]['locked_pf'])
+        rec=f"{int(R[('blend','gci')][m]['locked_w'])}-{min(START-1,14)-int(R[('blend','gci')][m]['locked_w'])}",pf=R[('blend','gci')][m]['locked_pf'])
 order=sorted(M,key=lambda m:-cons[m]["title"])
 for i,m in enumerate(order): cons[m]["rank"]=i+1
 bbo=sorted(M,key=lambda m:cons[m]["bbrank_mean"])

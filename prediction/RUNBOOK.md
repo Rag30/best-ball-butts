@@ -26,6 +26,7 @@ It runs from the MacBook, or from any Claude cloud session whose environment has
    - Call `gateway__upload_direct_lane` to get the `/files` URL and the scoped bearer token.
    - Download with the wrapper, from the run dir: `python3 <wrapper> get <token> <filename>`. It writes `snapshot.json` and prints its sha256, which must match the returned sha256.
      - `<wrapper>` in a cloud session is the absolute path `/home/user/best-ball-butts/prediction/pipeline/gateway_files.py` (the checkout must be at `/home/user/best-ball-butts`). An allow rule in `.claude/settings.json` matches exactly that path, so the command runs without a permission check. Elsewhere use `"$P/pipeline/gateway_files.py"`, which asks for permission as usual. Don't use raw `curl` for the gateway; the wrapper is what limits the lane to this one download and the brief upload. **Never write the token to a file.**
+   - **Playoffs (from Week 16 on):** the snapshot holds matchups only through Week 14. For each played playoff week N (15 up to `start` − 1), call `sleeper-draft__get_matchups` with `week: N` and save its JSON as `m26_wN.json` in the run dir. `fetch_data.py` stops with a message if one is missing; `sim4.py` locks those games to their real scores.
    - Run `python3 "$P/pipeline/fetch_data.py" --snapshot snapshot.json`.
    - Delete the workspace copy with `gateway__delete_file`.
 

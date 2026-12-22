@@ -22,7 +22,8 @@ from pathlib import Path
 
 BASE = "https://mcp.rrr-projects.com/files/"
 RUNS = (Path(__file__).resolve().parent.parent / "runs").resolve()
-TOKEN_RE = re.compile(r"[0-9a-f]{64}")
+# Old gateways issued 64-hex tokens; since Dec 2026 they are gwup1.<expiry>.<id>.<sig>.
+TOKEN_RE = re.compile(r"[0-9a-f]{64}|gwup1\.\d{10}\.[A-Za-z0-9_-]{8,64}\.[A-Za-z0-9_-]{20,128}")
 SNAPSHOT_RE = re.compile(r"bbb_snapshot_w\d{1,2}\.json")
 BRIEF_RE = re.compile(r"bbb_week\d{1,2}_brief\.pdf")
 MAX_PDF_BYTES = 20 * 1024 * 1024
@@ -57,7 +58,7 @@ def main(argv):
         fail(__doc__)
     op, token = argv[0], argv[1]
     if not TOKEN_RE.fullmatch(token):
-        fail("token must be the 64-hex upload token from gateway__upload_direct_lane")
+        fail("token must be the upload token from gateway__upload_direct_lane")
 
     if op == "get" and len(argv) == 3:
         name = argv[2]

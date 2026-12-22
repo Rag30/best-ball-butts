@@ -15,6 +15,11 @@ This repo is public: no secrets, tokens, home network details or personal data i
 
 ---
 
+## 2026-12-22 · Prediction: playoff weeks and gateway token
+- **Symptom:** The Week 16 run stopped twice. The gateway wrapper refused the upload token, and `fetch_data.py` crashed on a missing `m26_w15.json`.
+- **Real cause:** The gateway now issues `gwup1.<expiry>.<id>.<sig>` tokens; `gateway_files.py` only accepted 64-hex ones. Separately, the MCP snapshot (and the direct-API path) only hold matchups for Weeks 1–14, and `sim4.py` always simulated the Week 15 playoff games, even after they were played, so finished playoff results were never locked.
+- **Fix:** The wrapper accepts both token shapes (host and filename guards unchanged). Played playoff weeks come from `sleeper-draft__get_matchups` as `m26_wN.json`; `fetch_data.py` checks for them, `sim4.py` locks played playoff games to their real scores and keeps records and PF to Weeks 1–14, and `src_agg.py` caps the record at 14 games. Runbook step 1 updated. (#15)
+
 ## 2026-11-28 · Repo: tracked Wrangler cache file
 - **Symptom:** `worker/.wrangler/cache/wrangler-account.json` was a tracked file in this public repo. It held the Cloudflare account id and the account name, and the account name contains an email address.
 - **Real cause:** Wrangler wrote the file during a local run and it was committed with the Worker (7c7c7e9). `.wrangler/` in `.gitignore` keeps new files out but does not untrack one already committed.
