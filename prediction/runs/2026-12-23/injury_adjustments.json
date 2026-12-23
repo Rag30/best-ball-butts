@@ -1,0 +1,249 @@
+{
+ "7523": {
+  "name": "Trevor Lawrence",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.75,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Concussion (Wk14 MNF), missed Wk15; StatChasers expects him to clear and play Wk16, DK says Jaguars hopeful.",
+  "confidence": "medium",
+  "source": "https://statchasers.com/fantasy-football-injury-report/"
+ },
+ "2133": {
+  "name": "Davante Adams",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   16,
+   17
+  ],
+  "reason": "Hamstring surgery; 21-day window opening, could return Fri vs SEA but not a full workload.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+ },
+ "12495": {
+  "name": "Ollie Gordon II",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.4,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Left ankle; inactive the last two weeks, status TBD.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+ },
+ "9224": {
+  "name": "Chase Brown",
+  "manager": "Conrad",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Ankle; limited Tuesday, has a chance to play Wk16.",
+  "confidence": "low",
+  "source": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"
+ },
+ "2505": {
+  "name": "Darren Waller",
+  "manager": "Lauren",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Knee; inactive Wk15, status TBD.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+ },
+ "7547": {
+  "name": "Amon-Ra St. Brown",
+  "manager": "Lauren",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Ribs; 'even a chance' he plays Monday night, possibly a game-time call.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+ },
+ "13150": {
+  "name": "Darius Cooper",
+  "manager": "Lauren",
+  "weeks_out": [
+   16
+  ],
+  "multiplier": 1.0,
+  "multiplier_weeks": [],
+  "reason": "Knee; non-participant in the first Wk16 practice report.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+ },
+ "12545": {
+  "name": "Tyler Shough",
+  "manager": "Emma",
+  "weeks_out": [
+   16
+  ],
+  "multiplier": 0.4,
+  "multiplier_weeks": [
+   17
+  ],
+  "reason": "AC joint (throwing shoulder); ruled OUT for Wk16, Rattler starts.",
+  "confidence": "medium",
+  "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+ },
+ "8112": {
+  "name": "Drake London",
+  "manager": "Emma",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Concussion; in protocol, status TBD.",
+  "confidence": "low",
+  "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+ },
+ "9509": {
+  "name": "Bijan Robinson",
+  "manager": "Emma",
+  "weeks_out": [],
+  "multiplier": 0.7,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Knee; no structural damage, day-to-day, undecided vs TB.",
+  "confidence": "medium",
+  "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+ },
+ "4866": {
+  "name": "Saquon Barkley",
+  "manager": "Raghav",
+  "weeks_out": [],
+  "multiplier": 0.3,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Neck stinger (third this season); DNP Mon and Tue, trending toward missing Thursday's game vs HOU.",
+  "confidence": "low",
+  "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/saquon-barkley-neck-still-dnp-tuesday"
+ },
+ "5872": {
+  "name": "Deebo Samuel Sr.",
+  "manager": "Raghav",
+  "weeks_out": [],
+  "multiplier": 0.6,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Right shoulder aggravated vs LAC; uncertain for Wk16, not expected to be long-term.",
+  "confidence": "low",
+  "source": "https://statchasers.com/fantasy-football-injury-report/"
+ },
+ "11584": {
+  "name": "Bucky Irving",
+  "manager": "Ben",
+  "weeks_out": [
+   16
+  ],
+  "multiplier": 0.3,
+  "multiplier_weeks": [
+   17
+  ],
+  "reason": "Ankle/personal; away from team, not expected to play Wk16 vs ATL, Sean Tucker starts.",
+  "confidence": "low",
+  "source": "https://www.si.com/betting/latest-bucky-irving-update-indicates-star-running-back-will-miss-week-16-doesn-t-change-bucs-vs-falcons-odds"
+ },
+ "13287": {
+  "name": "Jeremiyah Love",
+  "manager": "Noelle",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "High-ankle sprain; IR window closes Wednesday, activation decision expected Thursday; workload limited if he returns.",
+  "confidence": "low",
+  "source": "https://www.rotoballer.com/player-news/jeremiyah-love-decision-expected-thursday/2027988"
+ },
+ "9753": {
+  "name": "Zach Charbonnet",
+  "manager": "Noelle",
+  "weeks_out": [
+   16
+  ],
+  "multiplier": 0.8,
+  "multiplier_weeks": [
+   17
+  ],
+  "reason": "Concussion; DNP Tuesday, likely misses the Christmas Day game.",
+  "confidence": "medium",
+  "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks"
+ },
+ "6770": {
+  "name": "Joe Burrow",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.9,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Ribs/soreness; limited all week, coach says not at major risk of missing Saturday vs IND.",
+  "confidence": "medium",
+  "source": "https://www.rotowire.com/football/headlines/joe-burrow-injury-set-for-limited-practices-in-week-16-654681"
+ },
+ "8167": {
+  "name": "Christian Watson",
+  "manager": "Ben",
+  "weeks_out": [],
+  "multiplier": 0.8,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "New quadriceps injury; limited Tuesday, Friday game at CHI, status TBD.",
+  "confidence": "low",
+  "source": "https://www.cbssports.com/fantasy/football/news/packers-christian-watson-limited-to-kick-off-week-16-prep/"
+ },
+ "2449": {
+  "name": "Stefon Diggs",
+  "manager": "Emma",
+  "weeks_out": [],
+  "multiplier": 0.5,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Knee/foot; did not practice Tuesday.",
+  "confidence": "low",
+  "source": "https://www.si.com/nfl/commanders/onsi/commanders-vikings-tuesday-injury-report-week-16"
+ },
+ "4199": {
+  "name": "Aaron Jones Sr.",
+  "manager": "Raghav",
+  "weeks_out": [],
+  "multiplier": 0.8,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Knee; limited on Tuesday's estimated report.",
+  "confidence": "low",
+  "source": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"
+ },
+ "5850": {
+  "name": "Josh Jacobs",
+  "manager": "Lauren",
+  "weeks_out": [],
+  "multiplier": 0.9,
+  "multiplier_weeks": [
+   16
+  ],
+  "reason": "Illness/finger; limited Tuesday after playing through the flu in Wk15.",
+  "confidence": "low",
+  "source": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-16-latest-news-updates-for-bijan-robinson-bucky-irving-trevor-lawrence-and-more-players-for-fantasy-football-175938161.html"
+ }
+}
