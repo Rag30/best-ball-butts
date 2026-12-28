@@ -96,3 +96,5 @@ It runs from the MacBook, or from any Claude cloud session whose environment has
 | blend_inj | blend plus the injury multipliers |
 
 Each engine runs 2 noise configs: base, and gci (gamma, corr 0.25, injury 1). Each run is 8,000 simulations, so there are 12 runs in total. The consensus is their mean.
+
+`sim4.py` zeroes every player's `weeks_out` from `injury_adjustments.json` for all six engines, so a ruled-out player never counts, whichever source projected him; its first output line says how many player-weeks it zeroed. The soft multipliers stay in `blend_inj` only. In the playoff editions (all of Weeks 1-14 locked) the projected weekly best-ball mean (`bb`) and SD (`wksd`) average the remaining playoff weeks.
