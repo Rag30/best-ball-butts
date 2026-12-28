@@ -1,7 +1,7 @@
 import sys as _s, os as _o; _s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__))); from wk import START
 """Best Ball Butts 2026 season simulator, Week-3 edition (sim3.py + the Week-1 repair-pass fixes + multi-week locking).
 Usage: uv run --with numpy --with scipy python sim4.py --proj proj_X.json [--noise normal|gamma] [--corr 0.25] [--injury 1]
-       [--lock 2] [--teamsd 4.0] [--weeksd 0.0] [--sdA 3.5] [--sdB 0.28] [--n 8000] [--seed 11] [--out result_X.json]
+       [--lock 2] [--outs injury_adjustments.json] [--teamsd 4.0] [--weeksd 0.0] [--sdA 3.5] [--sdB 0.28] [--n 8000] [--seed 11] [--out result_X.json]
 Projection format: {player_id: {"3": pts, ..., "17": pts}}  OR  {player_id: {"ros": total_pts_weeks_(lock+1)_to_17}}
   ("ros" is spread evenly over the player's non-bye remaining weeks).
 --lock L : weeks 1..L are locked to the actual Sleeper results in m26_w{w}.json (L=0 = pure roster strength, nothing locked).
@@ -15,6 +15,7 @@ ap.add_argument("--proj",required=True); ap.add_argument("--noise",default="norm
 ap.add_argument("--injury",type=float,default=0.0); ap.add_argument("--lock",type=int,default=START-1)
 ap.add_argument("--teamsd",type=float,default=4.0); ap.add_argument("--weeksd",type=float,default=0.0)
 ap.add_argument("--sdA",type=float,default=3.5); ap.add_argument("--sdB",type=float,default=0.28)
+ap.add_argument("--outs",default="injury_adjustments.json")
 ap.add_argument("--n",type=int,default=8000); ap.add_argument("--seed",type=int,default=11); ap.add_argument("--out",default=None)
 a=ap.parse_args(); rng=np.random.default_rng(a.seed); N=a.n; L=a.lock
 rost=json.load(open("rostered_players.json")); byes=json.load(open("byes_2026.json")); raw=json.load(open(a.proj))
@@ -33,6 +34,15 @@ def weekly(pid):
     return out
 rost={p:v for p,v in rost.items() if v["pos"] in POS}
 P={pid:weekly(pid) for pid in rost}
+# Hard availability for every engine: a player's injury_adjustments.json weeks_out are zeroed here, whatever the source.
+# Before this, only the blend and production builds read that file, so the sleeper_kfix, espn and market engines
+# simulated ruled-out players at full value. Zeroing is idempotent for the engines that already applied it. Soft
+# multipliers stay a blend_inj-only layer by design.
+OUTS=0
+if a.outs and _o.path.isfile(a.outs):
+    for pid,adj in json.load(open(a.outs)).items():
+        for w in (adj or {}).get("weeks_out",[]):
+            if pid in P and int(w) in P[pid] and P[pid][int(w)]>0: P[pid][int(w)]=0.0; OUTS+=1
 mgrs=sorted({v["manager"] for v in rost.values()}); rid={v["manager"]:v["roster_id"] for v in rost.values()}
 byr={m:[p for p,v in rost.items() if v["manager"]==m] for m in mgrs}
 avail={}
@@ -103,7 +113,7 @@ l1=np.where(f1==s1,wB,s1); l2=np.where(f2==s2,wA,s2); third=g(l1,l2,17); fourth=
 r1a=np.where(wA==s3,s6,s3); r1b=np.where(wB==s4,s5,s4); fifth=g(r1a,r1b,16); sixth=np.where(fifth==r1a,r1b,r1a)
 seventh=g(s7,s8,15); eighth=np.where(seventh==s7,s8,s7)
 place=np.stack([c,ru,third,fourth,fifth,sixth,seventh,eighth],axis=1)
-RW=[w for w in SW if w<=14]
+RW=[w for w in SW if w<=14] or SW  # playoffs: once Weeks 1-14 are all locked, average the remaining playoff weeks instead (was empty -> NaN)
 res={}
 for r in ids:
     fin={k:float(np.mean(place[:,k-1]==r)) for k in range(1,9)}; sd_={k:float(np.mean(seeds[:,k-1]==r)) for k in range(1,9)}
@@ -114,6 +124,7 @@ for r in ids:
         playoff=sum(sd_[k] for k in range(1,7)),bye=sd_[1]+sd_[2],seed1=sd_[1],final=fin[1]+fin[2],title=fin[1],
         x_finish=sum(k*v for k,v in fin.items()),finish=fin,seed=sd_,weekly_bb={w:float(S[(w,r)].mean()) for w in SW},
         weekly_paper={w:PAPER[(w,r)] for w in SW})
+print(f"weeks_out zeroed from {a.outs}: {OUTS} player-weeks; bb_avg/wk_sd weeks: {RW}")
 print(f"config: {vars(a)}\n{'Manager':8}{'rec':>5}{'paper':>7}{'BBavg':>7}{'wkSD':>6}{'xW':>6}{'xPF':>6}{'PO':>6}{'Bye':>6}{'Final':>7}{'Title':>7}{'xFin':>6}")
 for m,v in sorted(res.items(),key=lambda kv:-kv[1]["title"]):
     print(f"{m:8}{int(v['locked_w']):>3}-{LR-int(v['locked_w'])}{v['paper_avg']:7.1f}{v['bb_avg']:7.1f}{v['wk_sd']:6.1f}{v['x_wins']:6.2f}{v['x_pf']:6.0f}{v['playoff']:6.0%}{v['bye']:6.0%}{v['final']:7.0%}{v['title']:7.1%}{v['x_finish']:6.2f}")

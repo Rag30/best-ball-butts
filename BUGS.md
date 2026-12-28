@@ -15,6 +15,11 @@ This repo is public: no secrets, tokens, home network details or personal data i
 
 ---
 
+## 2026-12-28 · Prediction: injuries and playoff projections
+- **Symptom:** The season review found that players ruled out in `injury_adjustments.json` still scored in some engines (the market engine kept IR players at full value), and the Dec 16, 22 and 23 editions had NaN for the projected weekly best-ball mean and SD (`bb`, `wksd` in `agg.json`), so the Dec 16 brief quoted a different number as its "projected week".
+- **Real cause:** Only `src_blend_build.py` and `src_prod_build.py` read `injury_adjustments.json`; the sleeper_kfix, espn and market projections went into `sim4.py` untouched. Separately, `sim4.py` averaged `bb_avg` and `wk_sd` over the simulated weeks up to 14 only, an empty list once Weeks 1-14 were all locked.
+- **Fix:** `sim4.py` zeroes `weeks_out` for every engine (idempotent for blend and production; soft multipliers stay in blend_inj) and, in the playoffs, averages the remaining playoff weeks. `run_engine.sh` now stops on a failed simulation (`set -euo pipefail`). (PR number added after it opens)
+
 ## 2026-12-22 · Prediction: playoff weeks and gateway token
 - **Symptom:** The Week 16 run stopped twice. The gateway wrapper refused the upload token, and `fetch_data.py` crashed on a missing `m26_w15.json`.
 - **Real cause:** The gateway now issues `gwup1.<expiry>.<id>.<sig>` tokens; `gateway_files.py` only accepted 64-hex ones. Separately, the MCP snapshot (and the direct-API path) only hold matchups for Weeks 1–14, and `sim4.py` always simulated the Week 15 playoff games, even after they were played, so finished playoff results were never locked.
